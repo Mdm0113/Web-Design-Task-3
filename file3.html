@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dharti – Interactive Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="file3.css">
+</head>
+
+<body>
+
+    <!-- LIGHT/DARK MODE TOGGLE -->
+    <button id="themeToggle" aria-pressed="false" class="theme-btn">🌙 Dark Mode</button>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <h1 tabindex="0">Hi, I'm Mistry Dharti</h1>
+
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="intro-section">
+
+            <!-- SINGLE LOCAL IMAGE -->
+            <img src="https://uploads.onecompiler.io/42x6vnhen/446fymqg5/Screenshot%202025-12-04%20113228.png"
+                 alt="Profile photo of Dharti"
+                 class="profile-img"
+                 id="openModal"
+                 loading="lazy"
+                 tabindex="0">
+
+            <article class="intro-text">
+                <h2>About Me</h2>
+                <p>
+                    I am a B.Tech CSE student at GSFC University (3rd year, Semester 6).
+                    I enjoy building simple, clean, and responsive front-end interfaces.
+                    Passionate about UI/UX, web development, and modern design principles.
+                </p>
+            </article>
+        </section>
+
+        <!-- MODAL POPUP (hidden by default) -->
+        <div id="imageModal" class="modal" aria-hidden="true">
+            <div class="modal-content">
+                <button id="closeModal" class="close-btn" aria-label="Close image modal">✖</button>
+
+                <!-- LOCAL IMAGE FOR MODAL -->
+                <img src="https://uploads.onecompiler.io/42x6vnhen/446fymqg5/Screenshot%202025-12-04%20112313.png" class="modal-img" alt="Zoomed profile image">
+            </div>
+        </div>
+
+        <!-- LIVE REGION FOR ACCESSIBILITY -->
+        <div id="liveRegion" aria-live="polite" class="visually-hidden"></div>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="skills-section">
+            <h2>My Skills</h2>
+
+            <!-- FILTER BOX -->
+            <input type="text" id="skillFilter" class="filter-input"
+                   placeholder="Search skills..." aria-label="Filter skills">
+
+            <div class="skills-grid" id="skillsGrid">
+                <article class="card">
+                    <h3>Technical Skills</h3>
+                    <ul>
+                        <li class="skill-item">HTML5 & Semantic Structure</li>
+                        <li class="skill-item">CSS3 (Flexbox + Grid)</li>
+                        <li class="skill-item">Responsive Web Design</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>Tools</h3>
+                    <ul>
+                        <li class="skill-item">VS Code</li>
+                        <li class="skill-item">Git & GitHub</li>
+                        <li class="skill-item">Chrome DevTools</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>Soft Skills</h3>
+                    <ol>
+                        <li class="skill-item">Communication</li>
+                        <li class="skill-item">Teamwork</li>
+                        <li class="skill-item">Creativity</li>
+                    </ol>
+                </article>
+            </div>
+        </section>
+
+        <!-- HOBBIES SECTION -->
+        <section id="hobbies" class="hobbies-section">
+            <h2>Hobbies & Interests</h2>
+            <p>
+                I enjoy drawing, dancing, singing, exploring cafés, and reading books.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER (UPDATED TO BROWN THEME) -->
+    <footer class="site-footer">
+        <p>© 2025 Dharti | Interactive Portfolio</p>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="file3.js"></script>
+</body>
+</html>
